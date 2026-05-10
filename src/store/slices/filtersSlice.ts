@@ -35,3 +35,6 @@ export const {
   clearFilters,
 } = filtersSlice.actions;
 export default filtersSlice.reducer;
+{
+  /* this is imported to store */
+}
